@@ -15,18 +15,17 @@
         }
     },
     "app": {
-        "versionCode": 7,
-        "versionName": "0.6.0",
+        "versionCode": 8,
+        "versionName": "0.7.0",
         "changes": [
-            "Ingredients on packaged foods, also offline",
-            "Juice from concentrate gets the right grade",
-            "Grades for more foods, such as protein bars and shakes",
-            "New food data arrives right after an app update"
+            "Foods that help with high blood pressure, diabetes, high cholesterol and kidney disease",
+            "How well each is proven, with sources and cautions",
+            "Good products to choose from, with grade A or B"
         ],
         "file": {
-            "url": "https://raw.githubusercontent.com/GrandpaTin/larder-releases/main/files/larder-0.6.0.apk",
-            "sizeBytes": 30275240,
-            "sha256": "c77ce20f600afdf7fbed44a2f27fd6af66fa376a4ec532b24e8e79f3dc89c386"
+            "url": "https://raw.githubusercontent.com/GrandpaTin/larder-releases/main/files/larder-0.7.0.apk",
+            "sizeBytes": 30324392,
+            "sha256": "251f80e971be5b5953cb37acaa8420412c6df066594cb7592bd1eb6c17978e67"
         }
     }
 }
