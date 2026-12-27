@@ -15,17 +15,18 @@
         }
     },
     "app": {
-        "versionCode": 5,
-        "versionName": "0.4.0",
+        "versionCode": 6,
+        "versionName": "0.5.0",
         "changes": [
-            "Daily targets for your age, body and health conditions",
-            "Personal warnings, such as \"High in sodium for you\"",
-            "Progress towards your targets in the diary and nutrient list"
+            "Make your own foods, also from a barcode nobody knows",
+            "Recipes with nutrients per serving",
+            "Backup, restore and diary export in Settings",
+            "Calorie target says how certain it is"
         ],
         "file": {
-            "url": "https://raw.githubusercontent.com/GrandpaTin/larder-releases/main/files/larder-0.4.0.apk",
-            "sizeBytes": 30127116,
-            "sha256": "6da67e475937dfcf6a8e9ef3be802308aa5b678ebf077f4b881a024496e4143c"
+            "url": "https://raw.githubusercontent.com/GrandpaTin/larder-releases/main/files/larder-0.5.0.apk",
+            "sizeBytes": 30258780,
+            "sha256": "737fdbec7b228e41851f0c3d42e76189dca06fef1cab7843ffd20fbef928296f"
         }
     }
 }
