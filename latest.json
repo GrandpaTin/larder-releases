@@ -15,17 +15,18 @@
         }
     },
     "app": {
-        "versionCode": 10,
-        "versionName": "0.9.0",
+        "versionCode": 11,
+        "versionName": "0.9.1",
         "changes": [
-            "Weight, blood pressure, sleep and other measurements, with charts",
-            "Your own version of a packaged food starts with the exact numbers on its label",
-            "Faster search"
+            "\"1,200\" is read as 1200, and impossible amounts are questioned",
+            "Advice for a dangerously high blood pressure or low blood sugar",
+            "More cautions for kidney disease, warfarin and very low calorie goals",
+            "Hot dog, donut and other everyday words find the right food"
         ],
         "file": {
-            "url": "https://raw.githubusercontent.com/GrandpaTin/larder-releases/main/files/larder-0.9.0.apk",
-            "sizeBytes": 30622912,
-            "sha256": "a2395d33cda01fb5ce4db62d507f7f022448f2d035842f2b5ce2ff174b484b54"
+            "url": "https://raw.githubusercontent.com/GrandpaTin/larder-releases/main/files/larder-0.9.1.apk",
+            "sizeBytes": 30639296,
+            "sha256": "19363c3502090a895052aa298ac4d591bcd345da985d2ef0d891f92c7f33912e"
         }
     }
 }
