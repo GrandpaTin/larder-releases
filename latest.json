@@ -15,18 +15,17 @@
         }
     },
     "app": {
-        "versionCode": 4,
-        "versionName": "0.3.0",
+        "versionCode": 5,
+        "versionName": "0.4.0",
         "changes": [
-            "Scan barcodes with the camera",
-            "Find 860,000 packaged foods by brand",
-            "Food grades from A to E, with reasons",
-            "Updates from inside the app"
+            "Daily targets for your age, body and health conditions",
+            "Personal warnings, such as \"High in sodium for you\"",
+            "Progress towards your targets in the diary and nutrient list"
         ],
         "file": {
-            "url": "https://raw.githubusercontent.com/GrandpaTin/larder-releases/main/files/larder-0.3.0.apk",
-            "sizeBytes": 30044628,
-            "sha256": "2f08b2a9ff5ac75a6054bd5bdc86fba0bd2a0031f5fada9dcca715d383e1b1b7"
+            "url": "https://raw.githubusercontent.com/GrandpaTin/larder-releases/main/files/larder-0.4.0.apk",
+            "sizeBytes": 30127116,
+            "sha256": "6da67e475937dfcf6a8e9ef3be802308aa5b678ebf077f4b881a024496e4143c"
         }
     }
 }
