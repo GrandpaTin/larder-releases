@@ -13,5 +13,20 @@
             "sizeBytes": 62434935,
             "sha256": "0cb1c8f6b2449a0630fe98dabf60384c24547007f255074b2dd86e151c4c971e"
         }
+    },
+    "app": {
+        "versionCode": 4,
+        "versionName": "0.3.0",
+        "changes": [
+            "Scan barcodes with the camera",
+            "Find 860,000 packaged foods by brand",
+            "Food grades from A to E, with reasons",
+            "Updates from inside the app"
+        ],
+        "file": {
+            "url": "https://raw.githubusercontent.com/GrandpaTin/larder-releases/main/files/larder-0.3.0.apk",
+            "sizeBytes": 30044628,
+            "sha256": "2f08b2a9ff5ac75a6054bd5bdc86fba0bd2a0031f5fada9dcca715d383e1b1b7"
+        }
     }
 }
