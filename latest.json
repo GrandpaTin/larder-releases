@@ -1,31 +1,31 @@
 {
     "packagedFoods": {
         "manifest": {
-            "version": 2026122702,
+            "version": 2026122703,
             "schemaVersion": 1,
             "builtOn": "2026-12-27",
             "foodCount": 860620,
-            "sizeBytes": 162430976,
-            "sha256": "3ea76cf9e5ead0cb7557f84e960de8ab939224352e5956035a454ba23ffe4e55"
+            "sizeBytes": 167055360,
+            "sha256": "e14f286a5e515b6ccc76daf8c93b41bb3a4021ab4f9781c6083ac544744d8fda"
         },
         "file": {
-            "url": "https://raw.githubusercontent.com/GrandpaTin/larder-releases/main/files/packaged-foods-2026122702.db.gz",
-            "sizeBytes": 86502721,
-            "sha256": "86b8771c439518b98d65a167ef5981c9c7216030798ae3f3a49665cddd27b148"
+            "url": "https://raw.githubusercontent.com/GrandpaTin/larder-releases/main/files/packaged-foods-2026122703.db.gz",
+            "sizeBytes": 87700933,
+            "sha256": "c605979dc3cf040b9bab6d9a872df54bee9946788f02263871bd1e5a041814ff"
         }
     },
     "app": {
-        "versionCode": 8,
-        "versionName": "0.7.0",
+        "versionCode": 9,
+        "versionName": "0.8.0",
         "changes": [
-            "Foods that help with high blood pressure, diabetes, high cholesterol and kidney disease",
-            "How well each is proven, with sources and cautions",
-            "Good products to choose from, with grade A or B"
+            "Trends: averages and charts for every nutrient",
+            "Shows the year of a product label, and says when it is old",
+            "Explains carbs from sweeteners that have almost no calories"
         ],
         "file": {
-            "url": "https://raw.githubusercontent.com/GrandpaTin/larder-releases/main/files/larder-0.7.0.apk",
-            "sizeBytes": 30324392,
-            "sha256": "251f80e971be5b5953cb37acaa8420412c6df066594cb7592bd1eb6c17978e67"
+            "url": "https://raw.githubusercontent.com/GrandpaTin/larder-releases/main/files/larder-0.8.0.apk",
+            "sizeBytes": 30439080,
+            "sha256": "ffb0315e0be130308fd506685b15e63b06977efed7e7561d38d5c8c4ca3fd302"
         }
     }
 }
