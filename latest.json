@@ -1,0 +1,17 @@
+{
+    "packagedFoods": {
+        "manifest": {
+            "version": 2026122701,
+            "schemaVersion": 1,
+            "builtOn": "2026-12-27",
+            "foodCount": 860620,
+            "sizeBytes": 133636096,
+            "sha256": "91d759a1afb82a221a91edf2b7f9e35baa428b5ee748809cb73b73796fd0b8b0"
+        },
+        "file": {
+            "url": "https://raw.githubusercontent.com/GrandpaTin/larder-releases/main/files/packaged-foods-2026122701.db.gz",
+            "sizeBytes": 62434935,
+            "sha256": "0cb1c8f6b2449a0630fe98dabf60384c24547007f255074b2dd86e151c4c971e"
+        }
+    }
+}
