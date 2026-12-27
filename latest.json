@@ -1,32 +1,32 @@
 {
     "packagedFoods": {
         "manifest": {
-            "version": 2026122701,
+            "version": 2026122702,
             "schemaVersion": 1,
             "builtOn": "2026-12-27",
             "foodCount": 860620,
-            "sizeBytes": 133636096,
-            "sha256": "91d759a1afb82a221a91edf2b7f9e35baa428b5ee748809cb73b73796fd0b8b0"
+            "sizeBytes": 162430976,
+            "sha256": "3ea76cf9e5ead0cb7557f84e960de8ab939224352e5956035a454ba23ffe4e55"
         },
         "file": {
-            "url": "https://raw.githubusercontent.com/GrandpaTin/larder-releases/main/files/packaged-foods-2026122701.db.gz",
-            "sizeBytes": 62434935,
-            "sha256": "0cb1c8f6b2449a0630fe98dabf60384c24547007f255074b2dd86e151c4c971e"
+            "url": "https://raw.githubusercontent.com/GrandpaTin/larder-releases/main/files/packaged-foods-2026122702.db.gz",
+            "sizeBytes": 86502721,
+            "sha256": "86b8771c439518b98d65a167ef5981c9c7216030798ae3f3a49665cddd27b148"
         }
     },
     "app": {
-        "versionCode": 6,
-        "versionName": "0.5.0",
+        "versionCode": 7,
+        "versionName": "0.6.0",
         "changes": [
-            "Make your own foods, also from a barcode nobody knows",
-            "Recipes with nutrients per serving",
-            "Backup, restore and diary export in Settings",
-            "Calorie target says how certain it is"
+            "Ingredients on packaged foods, also offline",
+            "Juice from concentrate gets the right grade",
+            "Grades for more foods, such as protein bars and shakes",
+            "New food data arrives right after an app update"
         ],
         "file": {
-            "url": "https://raw.githubusercontent.com/GrandpaTin/larder-releases/main/files/larder-0.5.0.apk",
-            "sizeBytes": 30258780,
-            "sha256": "737fdbec7b228e41851f0c3d42e76189dca06fef1cab7843ffd20fbef928296f"
+            "url": "https://raw.githubusercontent.com/GrandpaTin/larder-releases/main/files/larder-0.6.0.apk",
+            "sizeBytes": 30275240,
+            "sha256": "c77ce20f600afdf7fbed44a2f27fd6af66fa376a4ec532b24e8e79f3dc89c386"
         }
     }
 }
