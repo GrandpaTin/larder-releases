@@ -15,17 +15,17 @@
         }
     },
     "app": {
-        "versionCode": 9,
-        "versionName": "0.8.0",
+        "versionCode": 10,
+        "versionName": "0.9.0",
         "changes": [
-            "Trends: averages and charts for every nutrient",
-            "Shows the year of a product label, and says when it is old",
-            "Explains carbs from sweeteners that have almost no calories"
+            "Weight, blood pressure, sleep and other measurements, with charts",
+            "Your own version of a packaged food starts with the exact numbers on its label",
+            "Faster search"
         ],
         "file": {
-            "url": "https://raw.githubusercontent.com/GrandpaTin/larder-releases/main/files/larder-0.8.0.apk",
-            "sizeBytes": 30439080,
-            "sha256": "ffb0315e0be130308fd506685b15e63b06977efed7e7561d38d5c8c4ca3fd302"
+            "url": "https://raw.githubusercontent.com/GrandpaTin/larder-releases/main/files/larder-0.9.0.apk",
+            "sizeBytes": 30622912,
+            "sha256": "a2395d33cda01fb5ce4db62d507f7f022448f2d035842f2b5ce2ff174b484b54"
         }
     }
 }
