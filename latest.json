@@ -15,21 +15,20 @@
         }
     },
     "app": {
-        "versionCode": 14,
-        "versionName": "0.12.0",
+        "versionCode": 15,
+        "versionName": "0.13.0",
         "changes": [
-            "Automatic daily backup to a file you choose",
-            "Scan and search from the app icon, and a calorie widget",
-            "A note when the label of a saved food has changed",
-            "Health Connect, if you turn it on",
-            "What to eat next, to fill what your day still lacks",
-            "Dark or light look, and metric or US units",
-            "Photos of labels stay with your foods"
+            "A calmer new look, light and dark",
+            "Scan and Search in a bar at the bottom of every main screen",
+            "The week and what is left of the day at the top of the diary",
+            "Amount, portion and meal first when you add a food",
+            "Layouts of their own for tablets and wide windows",
+            "Your day in short, and faster scanning and comparing"
         ],
         "file": {
-            "url": "https://raw.githubusercontent.com/GrandpaTin/larder-releases/main/files/larder-0.12.0.apk",
-            "sizeBytes": 62854354,
-            "sha256": "8f51e4894b99809ad3ab200513be9dedef6690ec5c12fce99cf3a601fb2fb531"
+            "url": "https://raw.githubusercontent.com/GrandpaTin/larder-releases/main/files/larder-0.13.0.apk",
+            "sizeBytes": 63091882,
+            "sha256": "4f96cf6e785f23da591d1630d49a93d81978e54b28ec89ca823555fab07eb3c7"
         }
     }
 }
