@@ -15,20 +15,21 @@
         }
     },
     "app": {
-        "versionCode": 12,
-        "versionName": "0.10.0",
+        "versionCode": 14,
+        "versionName": "0.12.0",
         "changes": [
-            "The scanner picks the barcode you aim at, not its neighbor",
-            "Add usual and saved meals in one go",
-            "Read a nutrition label with the camera, also offline",
-            "See what a food does to your day before you add it",
-            "Compare up to four foods",
-            "See where numbers come from, and correct them"
+            "Automatic daily backup to a file you choose",
+            "Scan and search from the app icon, and a calorie widget",
+            "A note when the label of a saved food has changed",
+            "Health Connect, if you turn it on",
+            "What to eat next, to fill what your day still lacks",
+            "Dark or light look, and metric or US units",
+            "Photos of labels stay with your foods"
         ],
         "file": {
-            "url": "https://raw.githubusercontent.com/GrandpaTin/larder-releases/main/files/larder-0.10.0.apk",
-            "sizeBytes": 62330063,
-            "sha256": "f3d7dbf739b812c99ba03cb9cda10900f188b9f4f654cf1e1ddac5a15298febd"
+            "url": "https://raw.githubusercontent.com/GrandpaTin/larder-releases/main/files/larder-0.12.0.apk",
+            "sizeBytes": 62854354,
+            "sha256": "8f51e4894b99809ad3ab200513be9dedef6690ec5c12fce99cf3a601fb2fb531"
         }
     }
 }
